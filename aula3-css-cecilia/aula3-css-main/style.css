@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;800&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+/*a cor do plano de fundo do site será índigo*/
+body{
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: rgb(171, 0, 151);
+}
+.container{
+display: flex;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+max-width: 1200px;
+}
+.container .card{
+    position: relative;
+    width: 340px;
+    height: 450px;
+    /*sombras ajustadas para brilho sutil azulado*/
+    box-shadow: inset 5px 5px 5px rgb(245, 209, 240),inset -5px -5px 15px rgb(222, 222, 221),5px 5px 15px rgb(243, 190, 255);
+    border-radius: 15px;
+    margin: 30px;
+}
+.container .card .box{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+right: 20px;
+bottom: 20px;
+background: rgb(245, 163, 252);
+border: 3px solid #ffe6fe;
+border-radius: 15px;
+display: flex;
+justify-content: center;
+align-items: center;
+transition: 0,5;
+}
+.container .card:hover .box{
+    transform: translateY(-50px);
+    background: linear-gradient(45deg, #eb54fc, #eccafe);
+    box-shadow: 0 15px 35px rgba(220, 220, 221, 0.4);
+}
+.container .card .box .content{
+    padding: 20px;
+    text-align: center;
+}
+/* Estilização do ícone musical*/
+.container .card .box .content .icon{
+    font-size: 4em;
+    color:hsla(308, 100%, 3%, 0.333);/*Cor inicial preta*/
+    margin-bottom: 10px;
+    transition: 0.5s;
+}
+/* No haver, o ícone fica branco para destacar no gradiente*/
+.container .card:hover .box .content .icon{
+    color:rgb(254, 255, 255);
+    transform: scale(1.1);
+}
+.container .card .box .content h2{
+    position: absolute;
+    top: -10px;
+    right: 30px;
+    font-size: 4em;
+    color:rgba(0, 0, 0, 0.166);
+    pointer-events: none;
+}
+.container .card .box .content h3{
+    font-size: 1.8em;
+    color:#ffe6fe;
+    margin-bottom: 10px;
+}
+.container .card .box .content p{
+    font-size: 1em;
+    font-weight: 300;
+    color:rgb(0, 0, 0);
+    line-height: 1.6;
+    transition: 0.5s;
+}
